@@ -27,6 +27,8 @@ class casting {
         System.out.println("Another Float Value: " + anotherFloatValue);
          System.out.println("****************************");
                   System.out.println("****************************");
+             double anotherDoubleValue = 99.99;
+
 
     }
 }
