@@ -14,10 +14,9 @@ class arthemetic {
          System.out.println("the total is " + multi );
         System.out.println("the total is " + dive );
         System.out.println("the total is " + mod );
-        System.out.println("***************Resuls**************");
 
 
 
-      
+      System.out.println("***************Resuls**************");
     }
 }
