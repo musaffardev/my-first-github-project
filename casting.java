@@ -25,5 +25,6 @@ class casting {
         System.out.println("Another Int Value: " + anotherIntValue);
         System.out.println("Another Long Value: " + anotherLongValue);
         System.out.println("Another Float Value: " + anotherFloatValue);
+         System.out.println("****************************");
     }
 }
